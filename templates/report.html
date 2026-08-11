@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Fault</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="navbar">
+
+    <a href="/dashboard">Dashboard</a>
+
+    <a href="/report">Report Fault</a>
+
+    <a href="/faults">Fault List</a>
+
+    <a href="/">Logout</a>
+
+</div>
+
+<div class="dashboard">
+
+<h1>🛠 Report Aircraft Fault</h1>
+
+<form action="/submit" method="POST">
+
+<label>Aircraft</label><br>
+<input type="text" name="aircraft" placeholder="e.g. Airbus A350" required><br><br>
+
+<label>System</label><br>
+<input type="text" name="system" placeholder="e.g. Electrical" required><br><br>
+
+<label>Priority</label><br>
+
+<select name="priority">
+
+<option>Low</option>
+<option>Medium</option>
+<option>High</option>
+
+</select>
+
+<br><br>
+
+<label>Description</label><br>
+
+<textarea
+name="description"
+rows="6"
+placeholder="Describe the fault..."
+required></textarea>
+
+<br><br>
+
+<button type="submit">Submit Fault</button>
+
+</form>
+
+</div>
+
+</body>
+</html>

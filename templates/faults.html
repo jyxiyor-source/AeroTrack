@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Fault List</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="navbar">
+
+    <a href="/dashboard">Dashboard</a>
+
+    <a href="/report">Report Fault</a>
+
+    <a href="/faults">Fault List</a>
+
+    <a href="/">Logout</a>
+
+</div>
+
+<div class="dashboard">
+
+<h1>Aircraft Fault List</h1>
+
+<table border="1" cellpadding="10">
+
+<tr>
+
+<th>ID</th>
+<th>Aircraft</th>
+<th>System</th>
+<th>Priority</th>
+<th>Description</th>
+<th>Status</th>
+<th>Complete</th>
+<th>Delete</th>
+
+</tr>
+
+{% for fault in faults %}
+
+<tr>
+
+<td>{{ fault[0] }}</td>
+<td>{{ fault[1] }}</td>
+<td>{{ fault[2] }}</td>
+<td>{{ fault[3] }}</td>
+<td>{{ fault[4] }}</td>
+<td>{{ fault[5] }}</td>
+<td>
+    <a href="/complete/{{ fault[0] }}">
+        <button>Complete</button>
+    </a>
+</td>
+
+<td>
+    <a href="/delete/{{ fault[0] }}">
+        <button>Delete</button>
+    </a>
+</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+<br><br>
+
+<a href="/dashboard">
+<button>Back to Dashboard</button>
+</a>
+
+</div>
+
+</body>
+
+</html>

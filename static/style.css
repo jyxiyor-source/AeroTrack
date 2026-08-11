@@ -1,0 +1,136 @@
+body{
+    margin:0;
+    background:#0f172a;
+    font-family:Arial, Helvetica, sans-serif;
+    color:white;
+}
+
+.login-box{
+
+    width:360px;
+
+    background:#1e293b;
+
+    padding:40px;
+
+    border-radius:12px;
+
+    color:white;
+
+    text-align:center;
+
+    box-shadow:0 0 25px rgba(0,0,0,.4);
+
+}
+
+.login-page{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+h1{
+
+    color:#3b82f6;
+
+}
+
+input{
+
+    width:100%;
+
+    padding:12px;
+
+    margin-top:15px;
+
+    border:none;
+
+    border-radius:8px;
+
+    box-sizing:border-box;
+
+}
+
+button{
+
+    width:100%;
+
+    margin-top:20px;
+
+    padding:12px;
+
+    background:#2563eb;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+}
+
+button:hover{
+
+    background:#1d4ed8;
+
+}
+
+.dashboard{
+    width:90%;
+    max-width:1200px;
+    margin:40px auto;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+    margin-bottom:40px;
+}
+
+.card{
+    width:250px;
+    background:#1e293b;
+    padding:30px;
+    border-radius:12px;
+    text-align:center;
+}
+
+.card h2{
+
+    color:#3b82f6;
+
+    font-size:40px;
+
+}
+
+.navbar{
+    background:#1f2937;
+    padding:15px 0;
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.navbar a{
+    color:white;
+    text-decoration:none;
+    margin:0 20px;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.navbar a:hover{
+    color:#3b82f6;
+}
+
+.dashboard h1{
+    text-align:center;
+    margin-bottom:40px;
+    color:#3b82f6;
+}

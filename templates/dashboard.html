@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="navbar">
+        <a href="/dashboard">Dashboard</a>
+        <a href="/report">Report Fault</a>
+        <a href="/faults">Fault List</a>
+        <a href="/">Logout</a>
+    </div>
+
+    <div class="dashboard">
+
+        <h1>✈ AeroTrack Dashboard</h1>
+
+        <div class="cards">
+
+            <div class="card">
+                <h2>{{ open_faults }}</h2>
+                <p>Open Faults</p>
+            </div>
+
+            <div class="card">
+                <h2>{{ critical_faults }}</h2>
+                <p>Critical Faults</p>
+            </div>
+
+            <div class="card">
+                <h2>{{ total_faults }}</h2>
+                <p>Total Faults</p>
+            </div>
+
+        </div>
+
+        <a href="/report">
+            <button>Report New Fault</button>
+        </a>
+
+        <br><br>
+
+        <a href="/faults">
+            <button>View Fault List</button>
+        </a>
+
+    </div>
+
+</body>
+
+</html>
